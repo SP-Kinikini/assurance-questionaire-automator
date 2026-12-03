@@ -1,0 +1,7 @@
+question_id,category,question_text
+Q-101,Cryptography,"How do you protect sensitive customer data using encryption at rest and TLS in transit?"
+Q-102,Access Control,"Is multi-factor authentication (MFA) enforced for all cloud and CDE access?"
+Q-103,Compliance,"Describe your PCI DSS compliance posture and how you segment cardholder data."
+Q-104,Threat & Vuln,"How frequently do you run vulnerability scans and third-party penetration tests?"
+Q-105,Legal & Privacy,"What is your incident response SLA and breach notification window under GDPR?"
+Q-106,Physical Security,"Provide biometric badge access logs for your on-premise colocation cages."
